@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Ninth Frame</title>
+<meta name="description" content="Portraits, headshots and studio pictures from Ninth Frame, a portrait studio in Lahore.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="portfolio">
+<a class="skip" href="#main">Skip to content</a>
+<header id="hdr"></header>
+<main id="main">
+<div class="pagehead"><div class="wrap"><h1>Portfolio</h1><p>Portraits and headshots, shown as we deliver them: in black and white first. Select a photograph to see it larger.</p></div></div>
+<div class="wrap" style="padding-bottom:90px">
+  <div class="filters" role="group" aria-label="Filter photographs" id="filters"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="masonry" id="grid"></div>
+</div>
+</main>
+<dialog class="lb" id="lb" aria-label="Photograph viewer">
+  <div class="lb-in">
+    <div class="lb-top"><span id="lb-n" aria-live="polite"></span><button class="x" type="button" id="lb-x" aria-label="Close">×</button></div>
+    <div class="lb-stage"><button class="lb-nav lb-prev" type="button" id="lb-p" aria-label="Previous photograph">‹</button><div class="ph" id="lb-ph"></div><button class="lb-nav lb-next" type="button" id="lb-nx" aria-label="Next photograph">›</button></div>
+    <div class="lb-cap"><span id="lb-c"></span><a href="book.html">Book a session like this</a></div>
+  </div>
+</dialog>
+<footer id="ftr"></footer>
+<script src="assets/js/photos.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/portfolio.js"></script>
+</body>
+</html>
