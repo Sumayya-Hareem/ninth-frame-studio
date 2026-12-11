@@ -17,13 +17,18 @@
   NF.bd = function (id) { return NF.BD.filter(function (b) { return b.id === id; })[0]; };
 
   /* Portfolio: the file, the category and the shape of its frame. */
-  var R = ["4/5", "3/4", "1/1", "2/3", "4/5", "3/4", "5/4", "3/4"];
-  NF.WORK = [];
-  for (var i = 1; i <= 20; i++) {
-    var k = "p" + (i < 10 ? "0" : "") + i;
-    NF.WORK.push({ id: k, photo: k, cat: i <= 12 ? "portrait" : "headshot", cap: i <= 12 ? "Portrait session" : "Headshot", r: R[i % R.length] });
-  }
-  [["s1", "4/5"], ["s2", "5/4"], ["s3", "1/1"], ["s4", "4/5"], ["s5", "5/4"], ["s6", "3/4"]].forEach(function (s) { NF.WORK.push({ id: s[0], photo: s[0], cat: "studio", cap: "In the studio", r: s[1] }); });
+  var W = [
+    ["p01", "portrait", "Portrait session", "2/3"], ["p02", "portrait", "Long exposure portrait", "4/5"], ["p03", "portrait", "Portrait session", "2/3"],
+    ["p04", "portrait", "Long exposure portrait", "2/3"], ["p05", "portrait", "Portrait session", "3/4"], ["p06", "portrait", "Portrait session", "3/2"],
+    ["p07", "portrait", "Portrait session", "2/3"], ["p08", "portrait", "Portrait session", "4/5"], ["p09", "portrait", "Portrait session", "2/3"],
+    ["p11", "portrait", "Portrait session", "3/2"], ["p12", "portrait", "Portrait session", "2/3"], ["p14", "portrait", "On location", "4/5"],
+    ["p17", "portrait", "Editorial", "3/4"],
+    ["p13", "headshot", "Headshot", "2/3"], ["p15", "headshot", "Headshot", "2/3"], ["p16", "headshot", "Headshot", "3/4"],
+    ["p18", "headshot", "Headshot", "1/1"], ["p19", "headshot", "Headshot", "2/3"], ["p20", "headshot", "Headshot", "3/4"],
+    ["s1", "studio", "In the studio", "2/3"], ["s2", "studio", "In the studio", "3/2"], ["s3", "studio", "In the studio", "3/2"],
+    ["s4", "studio", "In the studio", "3/2"], ["s5", "studio", "In the studio", "2/3"], ["s6", "studio", "In the studio", "3/2"]
+  ];
+  NF.WORK = W.map(function (w) { return { id: w[0], photo: w[0], cat: w[1], cap: w[2], r: w[3] }; });
   NF.CATS = [["all", "All"], ["portrait", "Portraits"], ["headshot", "Headshots"], ["studio", "In the studio"]];
 
   NF.POSTS = [
@@ -34,7 +39,7 @@
         "Bring two or three options, not ten. For a Portrait session we plan two looks, so one darker and one lighter piece gives you a real change without a long wait between them.",
         "Think about the backdrop. Dark clothes on dark paper will merge, and pale clothes on pale paper can wash out. We will talk it through at the start, and you can always change your mind on the day.",
         "Finally, press everything the night before and wear comfortable underlayers. Collars, hems and sleeves show more in a close frame than you would expect."] },
-    { id: "plain-backdrop", title: "Why we shoot headshots on a plain backdrop", cat: "Headshots", date: "2026-11-27", photo: "p14", mins: 3,
+    { id: "plain-backdrop", title: "Why we shoot headshots on a plain backdrop", cat: "Headshots", date: "2026-11-27", photo: "p20", mins: 3,
       intro: "A plain backdrop is not a lack of ideas. For a headshot it is the idea.",
       body: ["A headshot has one job: to show a person clearly and honestly. A plain backdrop keeps everything in the frame about you, with nothing behind to compete for attention.",
         "It also ages well. Busy locations tie a photograph to a moment, a trend or a place, while a calm grey or off-white background stays current for years and works on any platform, from a profile photo to a printed brochure.",
@@ -46,7 +51,7 @@
         "Black and white works best when the face is the subject: strong window-style light, a close crop, or an expression that is quiet and direct. It is also forgiving of mixed clothing colours and uneven skin tones.",
         "Colour is better when the colour is part of the story, such as a favourite scarf, a bright backdrop, or a family group where different outfits help you tell people apart.",
         "We shoot with both in mind and give you every selected photograph in each version. Most people end up choosing one or two favourites in black and white, even when they came expecting colour."] },
-    { id: "children", title: "Preparing children for a family session", cat: "Families", date: "2026-11-11", photo: "p10", mins: 4,
+    { id: "children", title: "Preparing children for a family session", cat: "Families", date: "2026-11-11", photo: "s1", mins: 4,
       intro: "Children are not difficult to photograph. They just need a plan that suits them.",
       body: ["Book around their day. Mid-morning and early afternoon are usually best, after a meal and before the tired part of the day. A hungry or sleepy child makes everyone's session harder.",
         "Tell them what will happen, in plain words. A photographer will take your picture, you will stand on some paper, and then you can go home. Younger children like to know the camera will not hurt, and older ones like to be asked their opinion.",

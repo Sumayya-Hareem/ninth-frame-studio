@@ -32,7 +32,7 @@
   }).join("");
 
   /* recent work */
-  $("#selected").innerHTML = ["p10", "p13", "p17"].map(function (k) { return '<figure><div class="ph">' + NF.img(k) + "</div></figure>"; }).join("");
+  $("#selected").innerHTML = ["p03", "p13", "p17"].map(function (k) { return '<figure><div class="ph">' + NF.img(k) + "</div></figure>"; }).join("");
 
   /* journal */
   $("#cards").innerHTML = NF.POSTS.slice(0, 3).map(function (p) {

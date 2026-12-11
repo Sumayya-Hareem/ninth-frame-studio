@@ -9,7 +9,7 @@ The studio, its address, prices and bookings are made up. It is a portfolio proj
 | Page | What it does |
 |---|---|
 | `index.html` | Home: hero portrait, an interactive contact sheet of nine frames (pick a frame and keep it, the red outline follows), the three packages, how a session goes, recent work and the latest journal articles |
-| `portfolio.html` | 26 photographs with category filters (kept in the URL, for example `?cat=studio`) and a full-screen viewer with arrow keys, swipe, wrap-around and focus return |
+| `portfolio.html` | 25 photographs with category filters (kept in the URL, for example `?cat=studio`) and a full-screen viewer with arrow keys, swipe, wrap-around and focus return |
 | `sessions.html` | The three packages side by side, a comparison table, the eight paper backdrops, how to prepare and a FAQ |
 | `book.html` | A five-step booking flow: package, backdrops (limited by the package), date and time, details, review. `?pkg=port` starts at step 2 |
 | `about.html` | The studio's story, how it works, gear and how to visit |

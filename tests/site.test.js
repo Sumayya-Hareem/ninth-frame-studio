@@ -20,15 +20,15 @@ const { BASE, launch, check, done } = require('./helpers');
 
     /* portfolio + lightbox */
     await page.goto(BASE + 'portfolio.html'); await page.waitForTimeout(200);
-    check('26 photographs listed', (await page.locator('#grid figure').count()) === 26);
-    await page.click('#filters [data-c="headshot"]'); check('headshot filter', (await page.locator('#grid figure').count()) === 8 && /8 photographs/.test(await page.textContent('#count')));
+    check('25 photographs listed', (await page.locator('#grid figure').count()) === 25);
+    await page.click('#filters [data-c="headshot"]'); check('headshot filter', (await page.locator('#grid figure').count()) === 6 && /6 photographs/.test(await page.textContent('#count')));
     check('filter kept in URL', /cat=headshot/.test(page.url()));
     await page.click('#filters [data-c="all"]');
     await page.click('#grid figure:nth-child(3) button'); await page.waitForTimeout(150);
-    check('viewer opens at photo 3', await page.isVisible('#lb') && /3 of 26/.test(await page.textContent('#lb-n')));
-    await page.keyboard.press('ArrowRight'); check('arrow key moves forward', /4 of 26/.test(await page.textContent('#lb-n')));
-    await page.click('#lb-p'); await page.click('#lb-p'); await page.click('#lb-p'); check('previous button, wrapping', /1 of 26/.test(await page.textContent('#lb-n')));
-    await page.click('#lb-p'); check('wraps to the last photo', /26 of 26/.test(await page.textContent('#lb-n')));
+    check('viewer opens at photo 3', await page.isVisible('#lb') && /3 of 25/.test(await page.textContent('#lb-n')));
+    await page.keyboard.press('ArrowRight'); check('arrow key moves forward', /4 of 25/.test(await page.textContent('#lb-n')));
+    await page.click('#lb-p'); await page.click('#lb-p'); await page.click('#lb-p'); check('previous button, wrapping', /1 of 25/.test(await page.textContent('#lb-n')));
+    await page.click('#lb-p'); check('wraps to the last photo', /25 of 25/.test(await page.textContent('#lb-n')));
     await page.keyboard.press('Escape'); check('Escape closes viewer', !(await page.isVisible('#lb')));
     check('focus returns to the thumbnail', await page.evaluate(() => document.activeElement && document.activeElement.closest('figure') !== null));
     await page.goto(BASE + 'portfolio.html?cat=studio'); check('?cat= deep link', (await page.locator('#grid figure').count()) === 6);
